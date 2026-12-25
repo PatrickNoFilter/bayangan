@@ -142,3 +142,8 @@ Copy `bayangan.py` anywhere with Python 3.10+. Point `BAYANGAN_CHROME`
 at a Chromium binary (the keyless Cloak 146 for the fingerprint patches;
 stock Chrome works but warns and loses engine-level stealth). Profiles
 are created next to the script.
+
+## License
+
+MIT (see `LICENSE`). The bundled fonts in `fonts/` (Carlito and Caladea)
+are licensed separately under the SIL Open Font License 1.1 (OFL).
