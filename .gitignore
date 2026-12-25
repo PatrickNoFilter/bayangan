@@ -1,0 +1,5 @@
+profiles/
+.venv/
+__pycache__/
+*.pyc
+chrome.log

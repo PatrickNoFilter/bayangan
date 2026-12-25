@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><title>Bayangan interaction test</title></head>
+<body>
+<h1>Test</h1>
+<input id="q" type="text" placeholder="ketik di sini">
+<button id="go">Cari</button>
+<div id="out">belum</div>
+<script>
+document.getElementById('go').addEventListener('click', () => {
+  document.getElementById('out').textContent =
+    'hasil: ' + document.getElementById('q').value +
+    ' | trusted-click-check via isTrusted on last event';
+});
+window.__events = [];
+['mousedown','mouseup','keydown'].forEach(t =>
+  document.addEventListener(t, e => window.__events.push(t + ':' + e.isTrusted)));
+</script>
+</body></html>
